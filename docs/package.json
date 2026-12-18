@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "undocs dev",
+    "build": "undocs build"
+  },
+  "devDependencies": {
+    "automd": "^0.4.3",
+    "motion-v": "^2.13.0",
+    "undocs": "npm:undocs-nightly@0.10.1-20261128-204624-1160e71"
+  }
+}
